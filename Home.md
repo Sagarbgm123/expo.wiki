@@ -1,10 +1,11 @@
 # Gathering pertinent information
 ## 1.What kind of information sources are to be searched?
+
     The sources used in the course project are very realiable and verified. Many youtube channels and Wikipedia have 
     recorded the importance of gaming machine. We have used internet sites to gather information about gaming machines.
 
-   Reliable TV channels like Discovery, National Geographic and History TV were very helpful in gathering information 
-   about existing models of gaming.
+    Reliable TV channels like Discovery, National Geographic and History TV were very helpful in gathering information 
+    about existing models of gaming.
 
 ## 2.What are the existing solutions to the problem?
 ### 1) ARCADE GAMES
