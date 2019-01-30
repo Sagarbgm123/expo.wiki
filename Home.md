@@ -1,11 +1,11 @@
 # Gathering pertinent information
 ## 1.What kind of information sources are to be searched?
 
-    The sources used in the course project are very realiable and verified. Many youtube channels and Wikipedia have 
-    recorded the importance of gaming machine. We have used internet sites to gather information about gaming machines.
+ The sources used in the course project are very realiable and verified. Many youtube channels and Wikipedia have 
+recorded the importance of gaming machine. We have used internet sites to gather information about gaming machines.
 
-    Reliable TV channels like Discovery, National Geographic and History TV were very helpful in gathering information 
-    about existing models of gaming.
+Reliable TV channels like Discovery, National Geographic and History TV were very helpful in gathering information 
+about existing models of gaming.
 
 ## 2.What are the existing solutions to the problem?
 ### 1) ARCADE GAMES
@@ -35,8 +35,8 @@ Current VR technology most commonly uses virtual reality headsets or multi-proje
 VR systems that include transmission of vibrations and other sensations to the user through a game controller or other devices are known as haptic systems. This tactile information is generally known as force feedback video gaming and training applications.
 
 ## 3Q. Have you gone through any DIY projects?
-	Yes, we have gone through several DIY projects in internet .These have given us new ideas to go through our 
-        project and implement it. These sites have also given us idea about tools that can be used for our project.
+Yes, we have gone through several DIY projects in internet .These have given us new ideas to go through our 
+project and implement it. These sites have also given us idea about tools that can be used for our project.
 ### 1)	GUM BALL GAME MACHINE
 ![](https://i.ytimg.com/vi/wlBDWM9Ci3A/maxresdefault.jpg)
 
